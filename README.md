@@ -1,4 +1,3 @@
-```markdown
 # 🌐 Group DOM Manipulation Assignment
 
 ## 📚 Objective
